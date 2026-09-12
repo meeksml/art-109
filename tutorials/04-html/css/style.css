@@ -1,0 +1,130 @@
+/* CSS RESETS*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* GENERAL CSS */
+
+body {
+    
+    background-color: #c8affa;
+    font-family: 'Arial', Helvetica, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.5;
+
+}
+
+header {
+
+  padding: 2rem;
+  margin-bottom: 3rem;
+  background-image: url(../images/joygi-header.jpg);
+  background-size: 70%;
+  color: #ff31a6;
+
+  text-align: center;
+
+  border-bottom:#ffffff 3px solid;
+
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: 800;
+
+}
+
+nav {
+
+    position: absolute;
+    right: 2rem;
+    top: 9.3rem;
+}
+
+nav a {
+
+    text-decoration: none;
+    color:#ffffff;
+    margin:  1rem;
+    font-weight: 400;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  background-color:#ff67cf;
+  color:#ffffff;
+
+max-width: 100%;
+  padding: 0.25rem;
+  margin-bottom: 0.5rem;
+  margin-top: 2rem;
+
+  
+}
+
+.portfolio-item h3 { /* ---------------- PORTFOLIO TITLES */
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: italic;
+  color:#000000;
+
+  margin-top: 2rem;
+}
+
+.portfolio-item p {
+
+    font-size: 1rem;
+    margin-left: 1rem;
+}
+
+main {
+   
+}
+
+.about-section, .portfolio-section, .contact-section {
+
+    margin-bottom: 4rem;
+}
+
+.about-content, .portfolio-content, .contact-content {
+
+    max-width: 60rem;
+    margin: 2rem auto;
+    
+}
+
+.portfolio-item {
+
+    margin-top: 1.5rem;
+    margin-bottom: 3rem;
+    background-color: #c387ff;
+    padding: 2rem;
+    text-align: center;
+
+    border-radius: 3rem;
+    
+}
+
+.portfolio-item img {
+
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+}
+
+.about-section {
+
+    background-color: #fc98e5;
+}
+
+footer {
+
+    background-color:#fc98e5;
+    font-size: 0.75rem;
+    font-style: italic;
+
+    margin: 1 auto;
+    padding: 0.5rem;
+}
