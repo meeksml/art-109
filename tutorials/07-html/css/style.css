@@ -1,0 +1,122 @@
+
+/* --------- ANIMATIONS */
+body {
+    animation: change-color 1s infinite ease alternate;
+}
+
+@keyframes change-color {
+    0% {background-color:aliceblue;}
+    50% {background-color: #e2d3ff;}
+    100% {background-color: #ffc3e3;}
+}
+
+.title {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align:center;
+    margin: 80px auto;
+    
+    animation: skew 1s infinite alternate;
+}
+
+@keyframes skew {
+    0% {transform: skew(0deg);}
+    100% {transform: skew(20deg);}
+}
+
+/* --------- ITEMS */
+.square {
+background-color: #c8affa;
+width: 100px;
+height: 100px;
+border-radius: 20px;
+
+margin: 40px auto;
+
+/* PUT TRANSITIONS IN MAIN CLASS */
+transition: all 0.5s; 
+
+}
+
+.square:hover {
+
+    background: #ff55b5;
+    transform: rotate(23deg);
+
+}
+
+.button-div {
+    text-align: center;
+}
+
+.button {
+    color: white;
+    background-color: #ff55b5;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 12px;
+
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+
+    background-color: #c8affa;
+    transform: scale(1.3);
+}
+
+.loading {
+    background-color: white;
+    width: 50vw;
+
+    animation: stretch 3s 3 normal;
+    
+}
+
+@keyframes stretch {
+    0% {width: 100px;}
+    100% {width: 50vw;}
+}
+
+.circle-div {
+    text-align: center;
+}
+
+.circle {
+   
+background-color: #c8affa;
+width: 500px;
+height: 500px;
+border-radius: 500px;
+
+margin: 40px auto;
+text-align: center;
+text-decoration: none;
+font-family: Arial, Helvetica, sans-serif;
+
+
+padding: 12px;
+display: inline-block;
+
+
+
+animation: move 1s infinite ease-in-out alternate;
+
+}
+
+@keyframes move {
+    0% {transform: translate(-100px, 0px);}
+    100%{transform: translate(0px, 100 px);}
+}
+
+.circle:hover {
+
+    animation: move2 1s infinite ease-in-out alternate;
+}
+
+@keyframes move2 {
+    0% {transform: translate(0px, -100px);}
+    100%{transform: translate(0px, 100 px);}
+}
