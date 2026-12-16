@@ -1,14 +1,30 @@
+
+/* ------ COLOR PALETTE ------ */
+
+:root{
+--bg-color-1: #c8affa;
+--bg-color-2: #ff31a6;
+
+}
+
+
+
 /* CSS RESETS*/
 * {
   margin: 0;
   padding: 0;
 }
 
-/* GENERAL CSS */
+/* ----------- GENERAL CSS */
+
+html {
+
+    scroll-behavior: smooth;
+}
 
 body {
     
-    background-color: #c8affa;
+    background-color: var(--bg-color-1);
     font-family: 'Arial', Helvetica, sans-serif;
     font-size: 1.1rem;
     line-height: 1.5;
@@ -21,7 +37,8 @@ header {
   margin-bottom: 3rem;
   background-image: url(../images/joygi-header.jpg);
   background-size: 70%;
-  color: #ff31a6;
+  
+  color: var(--bg-color-2);
 
   text-align: center;
 
@@ -33,14 +50,42 @@ header h1 {
   font-size: 3rem;
   font-weight: 800;
 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+
 }
 
-nav {
+nav { /* NAVIGATION BAR*/
 
     position: absolute;
     right: 2rem;
     top: 9.3rem;
+
+    
 }
+
+@media (max-width: 727px) {
+    nav{
+        padding-top: 4.5rem;
+    }
+}
+
+@media (max-width: 389px) {
+    nav{
+        margin: 1rem;
+        padding-top: 8rem;
+
+    }
+}
+
+@media (max-width: 359px) {
+    nav{
+        margin: 0;
+        padding-top: 13.5rem;
+
+    }
+}
+
 
 nav a {
 
@@ -48,36 +93,52 @@ nav a {
     color:#ffffff;
     margin:  1rem;
     font-weight: 400;
+
+    transition: all .5s ease;
 }
 
-h2 {
+
+nav a:hover {
+
+    background-color: #ff67cf;
+    
+}
+
+main { /* MOBILE RESPONSIVENESS*/ 
+    margin: 0;
+}
+
+@media(max-width: 350px) {
+    main {
+        margin: 1rem;
+    }
+}
+
+@media(max-width: 990px) {
+    main {
+        margin: 1rem;
+    }
+}
+
+
+h2 { /* ----DISPLAY TITLES */
   font-size: 2rem;
   font-weight: 600;
   background-color:#ff67cf;
   color:#ffffff;
 
 max-width: 100%;
-  padding: 0.25rem;
-  margin-bottom: 0.5rem;
-  margin-top: 2rem;
+  padding: 1rem;
+  margin-bottom: 0.25rem;
+  margin-top: 0.25rem;
+
+display: inline-block;
+border-radius: 3rem;
 
   
 }
 
-.portfolio-item h3 { /* ---------------- PORTFOLIO TITLES */
-  font-size: 1.5rem;
-  font-weight: 400;
-  font-style: italic;
-  color:#000000;
 
-  margin-top: 2rem;
-}
-
-.portfolio-item p {
-
-    font-size: 1rem;
-    margin-left: 1rem;
-}
 
 main {
    
@@ -107,11 +168,38 @@ main {
     
 }
 
-.portfolio-item img {
+.portfolio-item img, .portfolio-item video {
 
     max-width: 100%;
     margin: 0 auto;
     display: block;
+}
+
+iframe {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    display: black;
+    border-radius: 0.5rem;
+
+    aspect-ratio: 16/9;
+}
+
+
+.portfolio-item h3 { /* ------- PORTFOLIO TITLES */
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: italic;
+  color:#ffffff;
+
+  margin-top: 2rem;
+  
+}
+
+.portfolio-item p {
+
+    font-size: 1rem;
+    margin-left: 1rem;
 }
 
 .about-section {
@@ -127,4 +215,11 @@ footer {
 
     margin: 1 auto;
     padding: 0.5rem;
+}
+
+/* ----------- STYLE CLASSES */
+
+.accent-1{
+
+    color:#7b13bc;
 }
