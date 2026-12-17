@@ -64,6 +64,21 @@ footer {
     padding: 1rem 2rem;
 }
 
+footer img {
+    display: inline;
+    max-width: 15%;
+}
+
+
+/* ~~~~~~~~~~~~~~ FLEX STYLING ~~~~~~~~~~~~~~~~~~~ */
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+
 /* --------PORTFOLIO ITEMS */
 
 .portfolio-item {
