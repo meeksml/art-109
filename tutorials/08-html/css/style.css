@@ -18,10 +18,35 @@
   padding: 0;
 }
 
-/*--------------- USER FONT SIZE PREFERENCE */
-html {
-    font-size: 100%;
+
+
+/* Change box-sizing default to border-box */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
+
+
+/* Remove default spacing */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Respect user font settings */
+html {
+  font-size: 100%;
+}
+
+/* Make images responsive */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
 
 /* ----------RESPONSIVE CSS */
 
@@ -43,9 +68,33 @@ body {
 }
 
 header {
-
-    padding: 2rem;
+     padding: 2rem;
 }
+
+header h1 {
+    text-shadow:
+  2px 0 0 #cc81fe,
+  3px 2px 0 rgba(243, 140, 191, 0.5),
+  3px 0 3px #8c00ff,
+  5px 0 3px #c994ff,
+  9px 0 34px #bf94ff,
+  12px 0 30px #c8affa,
+  15px 0 45px #c8affa;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--font);
+    margin: 0 1rem;
+
+    transition: 0.3s ease;
+
+}
+
+nav a:hover {
+    color: var(--accent-2);
+}
+
 
 .about-content, .portfolio-content, .contact-content {
 
@@ -66,16 +115,31 @@ footer {
 
 footer img {
     display: inline;
-    max-width: 15%;
+    max-width: 3rem;
+    margin: 0 0.5rem;
+    padding-bottom: 0.5rem;
 }
 
 
-/* ~~~~~~~~~~~~~~ FLEX STYLING ~~~~~~~~~~~~~~~~~~~ */
+/* -------- FLEX STYLING --------- */
 
 .flex-container {
     display: flex;
     justify-content: space-between;
+    align-items: center;
    
+}
+
+.flex-container-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.flex-item-grid {
+
+    flex: 1 1 25%;
+    padding: 1rem;
+    box-sizing: border-box;
 }
 
 
@@ -83,12 +147,7 @@ footer img {
 
 .portfolio-item {
 
-    margin-top: 1.5rem;
-    margin-bottom: 3rem;
-    background-color: #c387ff;
-    padding: 2rem;
     text-align: center;
-
     border-radius: 3rem;
     
 }
