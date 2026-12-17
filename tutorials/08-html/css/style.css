@@ -28,19 +28,12 @@
 }
 
 
-/* Remove default spacing */
-* {
-  margin: 0;
-  padding: 0;
-}
-
-
 /* Respect user font settings */
 html {
   font-size: 100%;
 }
 
-/* Make images responsive */
+/* Make images responsive */ 
 img {
   max-width: 100%;
   display: block;

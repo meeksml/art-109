@@ -1,0 +1,180 @@
+
+/* ------ COLOR PALETTE ------ */
+
+:root{
+--bg-color-1: #130418;
+--bg-color-2: #ffb3f0;
+--font: #ffffff;
+--accent-1: #c8affa;
+--accent-2: #8738b1;
+
+}
+
+
+
+/* -------------------- CSS RESETS*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* Change box-sizing default to border-box */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+/* Respect user font settings */
+html {
+  font-size: 100%;
+}
+
+/* Make images responsive */ 
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+
+/* ----------RESPONSIVE CSS */
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* ----------- GENERAL CSS */
+
+body {
+    background-color: var(--bg-color-1);
+    color: var(--font);
+    font-size: 1.5rem;
+    line-height: 1.5;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+header {
+     padding: 2rem;
+}
+
+header h1 {
+    text-shadow:
+  2px 0 0 #cc81fe,
+  3px 2px 0 rgba(243, 140, 191, 0.5),
+  3px 0 3px #8c00ff,
+  5px 0 3px #c994ff,
+  9px 0 34px #bf94ff,
+  12px 0 30px #c8affa,
+  15px 0 45px #c8affa;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--font);
+    margin: 0 1rem;
+
+    transition: 0.3s ease;
+
+}
+
+nav a:hover {
+    color: var(--accent-2);
+}
+
+
+.about-content, .portfolio-content, .contact-content {
+
+    max-width: 60rem;
+    margin: 1rem 15rem;
+
+}
+
+.about-content h2, .portfolio-content h2, .contact-content h2 {
+
+    margin: 2rem 0;
+    
+}
+
+footer {
+    padding: 1rem 2rem;
+}
+
+footer img {
+    display: inline;
+    max-width: 3rem;
+    margin: 0 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+
+/* -------- FLEX STYLING --------- */
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+.flex-container-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.flex-item-grid {
+
+    flex: 1 1 25%;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+
+/* --------PORTFOLIO ITEMS */
+
+.portfolio-item {
+
+    text-align: center;
+    border-radius: 3rem;
+    
+}
+
+.portfolio-item img, .portfolio-item video {
+
+    max-width: 100%;
+    margin: 0 auto;
+    display: block;
+}
+
+
+.portfolio-item h3 { /* ------- PORTFOLIO TITLES */
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: italic;
+  color:#ffffff;
+
+  margin-top: 2rem;
+  
+}
+
+.portfolio-item p {
+
+    font-size: 1rem;
+    margin-left: 1rem;
+}
+
+iframe {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    display: black;
+    border-radius: 0.5rem;
+
+    aspect-ratio: 16/9;
+}
