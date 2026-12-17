@@ -126,11 +126,14 @@ footer img {
 .flex-container-grid {
     display: flex;
     flex-wrap: wrap;
+    gap: 1rem;
+    justify-content:center;
+    
 }
 
 .flex-item-grid {
 
-    flex: 1 1 25%;
+    flex: 1 0 15rem;
     padding: 1rem;
     box-sizing: border-box;
 }
@@ -140,8 +143,9 @@ footer img {
 
 .portfolio-item {
 
-    text-align: center;
-    border-radius: 3rem;
+    padding: 1rem;
+    background-color: var(--font);
+    color: var(--accent-2);
     
 }
 
